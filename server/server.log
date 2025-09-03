@@ -1,0 +1,14 @@
+{"environment":"development","level":"info","message":"Server started","port":"5000","timestamp":"2025-09-03T19:06:50.159Z"}
+{"environment":"development","level":"info","message":"Server started","port":"5000","timestamp":"2025-09-03T19:09:08.626Z"}
+{"environment":"development","level":"info","message":"Server started","port":"5000","timestamp":"2025-09-03T19:20:49.102Z"}
+{"environment":"development","level":"info","message":"Server started","port":"5000","timestamp":"2025-09-03T19:29:29.160Z"}
+{"body":{},"level":"info","message":"Processing auth request","method":"GET","path":"/register","query":{},"timestamp":"2025-09-03T19:39:18.172Z"}
+{"duration":"4ms","ip":"::1","level":"info","message":"Request completed","method":"GET","status":404,"timestamp":"2025-09-03T19:39:18.175Z","url":"/api/auth/register","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36"}
+{"level":"info","message":"::1 - - [03/Sep/2025:19:39:18 +0000] \"GET /api/auth/register HTTP/1.1\" 404 156 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36\"","timestamp":"2025-09-03T19:39:18.175Z"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Request completed","method":"GET","status":404,"timestamp":"2025-09-03T19:39:18.619Z","url":"/favicon.ico","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36"}
+{"level":"info","message":"::1 - - [03/Sep/2025:19:39:18 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"http://localhost:5000/api/auth/register\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36\"","timestamp":"2025-09-03T19:39:18.619Z"}
+{"environment":"development","level":"info","message":"Server started","port":"5000","timestamp":"2025-09-03T19:40:28.837Z"}
+{"body":{},"level":"info","message":"Processing auth request","method":"GET","path":"/register","query":{},"timestamp":"2025-09-03T20:23:15.353Z"}
+{"duration":"5ms","ip":"::1","level":"info","message":"Request completed","method":"GET","status":404,"timestamp":"2025-09-03T20:23:15.357Z","url":"/api/auth/register","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36"}
+{"level":"info","message":"::1 - - [03/Sep/2025:20:23:15 +0000] \"GET /api/auth/register HTTP/1.1\" 404 156 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36\"","timestamp":"2025-09-03T20:23:15.358Z"}
+{"environment":"development","level":"info","message":"Server started","port":"5000","timestamp":"2025-09-03T20:26:53.535Z"}
